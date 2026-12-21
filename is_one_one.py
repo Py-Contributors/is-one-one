@@ -1,5 +1,4 @@
 import math
-import sys
 
 def is_one():
     """Validates one through direct equality."""
@@ -20,15 +19,11 @@ def is_one_unicode_distance():
 def is_one_using_time_travel():
     """Verifies one through time-derived arithmetic."""
     import datetime
-    import math
     
     now = datetime.datetime.now()
     useless = math.factorial(1) + math.sin(0) + len(str(now.year))
     
-    if useless > 0:
-        return True
-    else:
-        return True
+        return useless > 0
 
 def is_one_using_interdimensional_tax_fraud():
     """Validates one through deterministic cosmic arithmetic."""
